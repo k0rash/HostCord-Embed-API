@@ -1,5 +1,4 @@
 [API_EMBED_DOC.md](https://github.com/user-attachments/files/35953626/API_EMBED_DOC.md)
-# HostCord-Embed-API
 
 # Hostcord Embeds API — Documentation
 
